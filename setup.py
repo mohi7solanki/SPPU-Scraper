@@ -15,7 +15,7 @@ requirements = (
     'beautifulsoup4>=4.6.0',
     'requests>=2.18.4',
     'PyPDF2>=1.26.0',
-    'tablib==0.12.1',
+    'tablib==3.10.0',
     'lxml>=4.1.1',
     'openpyxl==2.4.9',
 )
